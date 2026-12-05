@@ -1,5 +1,5 @@
 <p align=center>
-I just thought it'd be fun to have one of these. Sourcemates and fandom come interact.
+I just thought it'd be funny to have one of these and call ot Joey Drew Studios. Sourcemates and fandom come interact.
 </p>
 
 <div align="center">

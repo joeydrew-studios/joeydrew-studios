@@ -1,4 +1,6 @@
-I just thought it'd be fun to have one of these. Sourcemates and fandom come interact.
+<p align=center>
+I just thought it'd be fun to have one of these. Sourcemates and fandom come interinte
+</p>
 
 <div align="center">
 <img width="133" height="360" alt="1000018044" src="https://github.com/user-attachments/assets/a1707dfa-fbd3-4357-bbf8-c656d0906a4c" />

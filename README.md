@@ -1,5 +1,5 @@
 <p align=center>
-I just thought it'd be fun to have one of these. Sourcemates and fandom come interinte
+I just thought it'd be fun to have one of these. Sourcemates and fandom come interact.
 </p>
 
 <div align="center">

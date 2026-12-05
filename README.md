@@ -3,5 +3,5 @@ I just thought it'd be funny to have one of these and call ot Joey Drew Studios.
 </p>
 
 <div align="center">
-<img width="133" height="360" alt="1000018044" src="https://github.com/user-attachments/assets/a1707dfa-fbd3-4357-bbf8-c656d0906a4c" />
+<img width="288" height="523" alt="1000018034" src="https://github.com/user-attachments/assets/ebc96121-515e-4fd0-84a9-5602578924d0" />
 </div>
